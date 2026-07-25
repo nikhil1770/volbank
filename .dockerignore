@@ -1,0 +1,28 @@
+# Keep the build context small & the image clean
+.git/
+.gitignore
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Generated artifacts — mounted as volumes at runtime, not baked in
+data/raw/*
+data/processed/*
+results/*
+reports/*
+
+# Docs & notebooks are not needed inside the runtime image
+docs/
+notebooks/
+*.md
+LICENSE
+.env

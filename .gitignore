@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Environments ---
+.venv/
+venv/
+env/
+.env
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Tooling caches ---
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- Local tooling (not part of the project) ---
+.claude/
+.agents/
+
+# --- Data & generated artifacts (keep folder structure via .gitkeep) ---
+data/raw/*
+data/processed/*
+results/*
+reports/*
+!**/.gitkeep

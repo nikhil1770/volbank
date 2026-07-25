@@ -1,0 +1,12 @@
+services:
+  volbank:
+    build: .
+    container_name: volbank
+    ports:
+      - "8501:8501"          # Streamlit dashboard
+    volumes:
+      - ./data:/app/data      # persist fetched data
+      - ./results:/app/results
+      - ./reports:/app/reports
+    env_file:
+      - .env

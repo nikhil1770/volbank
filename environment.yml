@@ -1,0 +1,15 @@
+# VolBank — conda environment
+# Create:   conda env create -f environment.yml
+# Update:   conda env update -f environment.yml --prune
+# Activate: conda activate volbank
+#
+# conda supplies a clean Python 3.11 interpreter; the actual project
+# packages live in requirements.txt (single source of truth, shared with Docker).
+name: volbank
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

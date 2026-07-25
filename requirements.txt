@@ -1,0 +1,33 @@
+# VolBank — Python dependencies (unpinned; single source of truth for conda + Docker)
+
+# --- Data ---
+yfinance            # daily prices via free API
+pandas
+numpy
+pyarrow             # fast parquet read/write for saved results
+
+# --- Modelling ---
+arch                # GARCH / EGARCH / GJR
+statsmodels         # ADF/KPSS, Ljung-Box, ARCH-LM
+scipy               # stats, hand-coded Kupiec/Christoffersen
+torch               # LSTM volatility model
+
+# --- Charts ---
+matplotlib
+plotly
+
+# --- Dashboard (Phase 6+) ---
+streamlit
+
+# --- Notebooks (VS Code Jupyter / JupyterLab) ---
+ipykernel           # lets VS Code use the `volbank` conda env as a kernel
+jupyterlab          # optional standalone notebook UI
+
+# --- Optional AI layer (Phase 8): Gemini auto risk-report ---
+google-genai        # Google Gemini SDK (reads GEMINI_API_KEY)
+python-dotenv       # load .env into notebooks/scripts
+# transformers       # FinBERT sentiment (install only when needed)
+
+# --- Dev tooling (optional; installed via `make install`) ---
+# ruff
+# pre-commit
